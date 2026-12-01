@@ -414,7 +414,8 @@
      "op": "x2"
     }
    ],
-   "rules": []
+   "rules": [],
+   "x_over": "proportional"
   },
   "recover": {
    "label": "Recover installation",
@@ -509,7 +510,8 @@
      "op": "x2"
     }
    ],
-   "rules": []
+   "rules": [],
+   "x_over": "proportional"
   },
   "standing_seam": {
    "label": "Standing seam awning installation",
@@ -567,7 +569,8 @@
    ],
    "rules": [
     "12 ft projection and beyond is a custom quote"
-   ]
+   ],
+   "x_over": "proportional"
   },
   "canopy": {
    "label": "G-gutter canopy installation",
@@ -1249,7 +1252,7 @@
      "mid_arm": {
       "dim": "width",
       "over": 8.0,
-      "note": "Over 8 ft wide this shutter takes a middle arm. The arm is already in the panel price; its $60 of powder coat is broken out on the coating line."
+      "note": "Over 8 ft wide this shutter takes a middle arm. Make sure there is a place for the middle arm to land."
      }
     },
     {
@@ -1464,7 +1467,7 @@
      "mid_arm": {
       "dim": "width",
       "over": 8.0,
-      "note": "Over 8 ft wide this shutter takes a middle arm. The arm is already in the panel price; its $60 of powder coat is broken out on the coating line."
+      "note": "Over 8 ft wide this shutter takes a middle arm. Make sure there is a place for the middle arm to land."
      }
     },
     {
@@ -1679,7 +1682,7 @@
      "mid_arm": {
       "dim": "width",
       "over": 8.0,
-      "note": "Over 8 ft wide this shutter takes a middle arm. The arm is already in the panel price; its $60 of powder coat is broken out on the coating line."
+      "note": "Over 8 ft wide this shutter takes a middle arm. Make sure there is a place for the middle arm to land."
      }
     },
     {
@@ -1934,7 +1937,7 @@
      "mid_arm": {
       "dim": "width",
       "over": 8.0,
-      "note": "Over 8 ft wide this shutter takes a middle arm. The arm is already in the panel price; its $60 of powder coat is broken out on the coating line."
+      "note": "Over 8 ft wide this shutter takes a middle arm. Make sure there is a place for the middle arm to land."
      }
     }
    ]
@@ -10992,6 +10995,11 @@
          "id": "sauleda_striped",
          "label": "Sauleda 46\" striped",
          "rate": -0.8
+        },
+        {
+         "id": "sauleda_vinyl",
+         "label": "Sauleda Vinyl",
+         "rate": 0.55
         }
        ]
       },
@@ -11194,6 +11202,11 @@
          "id": "sauleda_striped",
          "label": "Sauleda 46\" striped",
          "rate": -0.8
+        },
+        {
+         "id": "sauleda_vinyl",
+         "label": "Sauleda Vinyl",
+         "rate": 0.55
         }
        ]
       },
