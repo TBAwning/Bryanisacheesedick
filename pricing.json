@@ -59,6 +59,93 @@
    "amount": 200.0
   }
  ],
+ "permit_rules": {
+  "labor_per_job": 300.0,
+  "engineering": 750.0,
+  "tiers": {
+   "A": {
+    "canopy_min": 850.0,
+    "canopy_base": 0.0,
+    "canopy_sqft": 1.45,
+    "canopy_pct": 0.0,
+    "awning_flat": 500.0,
+    "electrical": 250.0,
+    "lettering": 500.0
+   },
+   "B": {
+    "canopy_min": 0.0,
+    "canopy_base": 150.0,
+    "canopy_sqft": 0.0,
+    "canopy_pct": 0.0115,
+    "awning_flat": 250.0,
+    "electrical": 225.0,
+    "lettering": 200.0
+   }
+  },
+  "locations": [
+   {
+    "name": "Tampa",
+    "tier": "A"
+   },
+   {
+    "name": "Hillsborough County (unincorporated)",
+    "tier": "A"
+   },
+   {
+    "name": "Manatee County (unincorporated)",
+    "tier": "A"
+   },
+   {
+    "name": "Pasco County (unincorporated)",
+    "tier": "A"
+   },
+   {
+    "name": "Bradenton",
+    "tier": "A"
+   },
+   {
+    "name": "Osceola County",
+    "tier": "A"
+   },
+   {
+    "name": "St. Petersburg",
+    "tier": "B"
+   },
+   {
+    "name": "Clearwater",
+    "tier": "B"
+   },
+   {
+    "name": "Pinellas County (unincorporated)",
+    "tier": "B"
+   },
+   {
+    "name": "Polk County (unincorporated)",
+    "tier": "B"
+   },
+   {
+    "name": "Lakeland",
+    "tier": "B"
+   },
+   {
+    "name": "Hernando County",
+    "tier": "B"
+   },
+   {
+    "name": "Mount Dora",
+    "tier": "B"
+   },
+   {
+    "name": "Sarasota (city)",
+    "tier": "B"
+   },
+   {
+    "name": "Sarasota County (unincorporated)",
+    "tier": "B"
+   }
+  ],
+  "default_tier": "A"
+ },
  "install_tables": {
   "bahama_decorative": {
    "label": "Decorative Bahama shutter installation",
@@ -1951,6 +2038,18 @@
        ]
       },
       {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "frame_finish",
        "label": "Frame finish",
        "type": "select",
@@ -2072,10 +2171,10 @@
       "second_story"
      ],
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      },
      "graphics": {
       "setup": 50.0,
@@ -2198,6 +2297,18 @@
        ]
       },
       {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "frame_finish",
        "label": "Frame finish",
        "type": "select",
@@ -2319,10 +2430,10 @@
       "second_story"
      ],
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      },
      "graphics": {
       "setup": 50.0,
@@ -2636,6 +2747,18 @@
          "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
         }
        ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
       },
       {
        "id": "frame_finish",
@@ -4169,10 +4292,10 @@
       }
      },
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     },
     {
@@ -4428,6 +4551,18 @@
          "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
         }
        ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
       },
       {
        "id": "frame_finish",
@@ -5497,10 +5632,10 @@
       }
      },
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     },
     {
@@ -5756,6 +5891,18 @@
          "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
         }
        ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
       },
       {
        "id": "frame_finish",
@@ -7057,10 +7204,10 @@
       }
      },
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     }
    ]
@@ -7093,6 +7240,40 @@
      "rate": 47.34,
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "include",
+         "label": "Include permit",
+         "included": true
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        },
+        {
+         "id": "none",
+         "label": "No permit",
+         "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "pole_mounting",
        "label": "Mounting",
        "type": "select",
@@ -7157,6 +7338,12 @@
        "mill": 62.43,
        "basis": "lineal_ft"
       }
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     },
     {
@@ -7166,6 +7353,40 @@
      "rate": 65.88,
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "include",
+         "label": "Include permit",
+         "included": true
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        },
+        {
+         "id": "none",
+         "label": "No permit",
+         "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "pole_mounting",
        "label": "Mounting",
        "type": "select",
@@ -7230,6 +7451,12 @@
        "mill": 62.43,
        "basis": "lineal_ft"
       }
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     },
     {
@@ -7239,6 +7466,40 @@
      "rate": 73.83,
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "include",
+         "label": "Include permit",
+         "included": true
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        },
+        {
+         "id": "none",
+         "label": "No permit",
+         "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "pole_mounting",
        "label": "Mounting",
        "type": "select",
@@ -7303,6 +7564,12 @@
        "mill": 62.43,
        "basis": "lineal_ft"
       }
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     }
    ]
@@ -7361,6 +7628,18 @@
          "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
         }
        ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
       },
       {
        "id": "pole_mounting",
@@ -7452,10 +7731,10 @@
       "second_story"
      ],
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     },
     {
@@ -7485,6 +7764,18 @@
          "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
         }
        ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
       },
       {
        "id": "pole_mounting",
@@ -7568,10 +7859,10 @@
       "second_story"
      ],
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     },
     {
@@ -7601,6 +7892,18 @@
          "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
         }
        ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
       },
       {
        "id": "pole_mounting",
@@ -7696,10 +7999,10 @@
       "second_story"
      ],
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     },
     {
@@ -7729,6 +8032,18 @@
          "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
         }
        ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
       },
       {
        "id": "pole_mounting",
@@ -7816,10 +8131,10 @@
       "second_story"
      ],
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     }
    ],
@@ -9983,6 +10298,40 @@
      "rate": 34,
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "include",
+         "label": "Include permit",
+         "included": true
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        },
+        {
+         "id": "none",
+         "label": "No permit",
+         "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "pole_mounting",
        "label": "Mounting",
        "type": "select",
@@ -10074,6 +10423,12 @@
        "mill": 62.43,
        "basis": "lineal_ft"
       }
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     },
     {
@@ -10082,6 +10437,40 @@
      "basis": "sqft",
      "rate": 40,
      "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "include",
+         "label": "Include permit",
+         "included": true
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        },
+        {
+         "id": "none",
+         "label": "No permit",
+         "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
       {
        "id": "pole_mounting",
        "label": "Mounting",
@@ -10174,6 +10563,12 @@
        "mill": 62.43,
        "basis": "lineal_ft"
       }
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     },
     {
@@ -10182,6 +10577,40 @@
      "basis": "sqft",
      "rate": 50,
      "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "include",
+         "label": "Include permit",
+         "included": true
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        },
+        {
+         "id": "none",
+         "label": "No permit",
+         "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
       {
        "id": "pole_mounting",
        "label": "Mounting",
@@ -10274,6 +10703,12 @@
        "mill": 62.43,
        "basis": "lineal_ft"
       }
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     },
     {
@@ -10282,6 +10717,40 @@
      "basis": "sqft",
      "rate": 60,
      "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "include",
+         "label": "Include permit",
+         "included": true
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        },
+        {
+         "id": "none",
+         "label": "No permit",
+         "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
       {
        "id": "pole_mounting",
        "label": "Mounting",
@@ -10374,6 +10843,12 @@
        "mill": 62.43,
        "basis": "lineal_ft"
       }
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     }
    ],
@@ -10431,10 +10906,10 @@
       }
      },
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 400.0
+      "drafting": 400.0,
+      "rate": "posts"
      },
      "options": [
       {
@@ -10458,6 +10933,18 @@
          "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
         }
        ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
       },
       {
        "id": "fabric",
@@ -10718,9 +11205,27 @@
       },
       {
        "id": "staple",
-       "label": "Staple-on (strip frame)",
-       "type": "rate_sqft",
-       "unit_price": 1.95
+       "label": "Staple-on",
+       "type": "select",
+       "rate_basis": "per_sqft",
+       "choices": [
+        {
+         "id": "none",
+         "label": "None",
+         "rate": 0,
+         "included": true
+        },
+        {
+         "id": "strip",
+         "label": "Strip frame",
+         "rate": 1.95
+        },
+        {
+         "id": "disassembly",
+         "label": "Requires disassembly (internal staple channels)",
+         "rate": 10.48
+        }
+       ]
       },
       {
        "id": "wrap",
@@ -11448,17 +11953,6 @@
      "note": "Per unique unit"
     },
     {
-     "id": "permitting",
-     "label": "Permitting",
-     "basis": "each",
-     "rate": 488.0,
-     "options": [],
-     "powder_coat": null,
-     "install_table": null,
-     "dims": [],
-     "note": "Per structure, plus $300 per job"
-    },
-    {
      "id": "custom_notch",
      "label": "Custom frame notch",
      "basis": "each",
@@ -11957,354 +12451,354 @@
      ],
      "cells": {
       "18": {
-       "24": 487.63,
-       "36": 544.31,
-       "48": 600.99,
-       "60": 753.68,
-       "72": 810.36,
-       "84": 867.04,
-       "96": 923.72,
-       "108": 1110.91,
-       "120": 1167.59,
-       "132": 1224.27,
-       "144": 1280.95,
-       "156": 1433.64,
-       "168": 1490.32,
-       "180": 1547.0,
-       "192": 1603.68,
-       "204": 1790.87,
-       "216": 1847.55,
-       "228": 1904.23,
-       "240": 1960.91,
-       "252": 2113.6,
-       "264": 2170.28,
-       "276": 2226.96,
-       "288": 2283.64
+       "24": 577.38,
+       "36": 653.61,
+       "48": 729.83,
+       "60": 906.63,
+       "72": 982.85,
+       "84": 1059.08,
+       "96": 1135.3,
+       "108": 1365.73,
+       "120": 1441.96,
+       "132": 1518.18,
+       "144": 1594.41,
+       "156": 1771.2,
+       "168": 1847.43,
+       "180": 1923.65,
+       "192": 1999.88,
+       "204": 2230.3,
+       "216": 2306.53,
+       "228": 2382.76,
+       "240": 2458.98,
+       "252": 2635.78,
+       "264": 2712.0,
+       "276": 2788.23,
+       "288": 2864.45
       },
       "24": {
-       "24": 532.31,
-       "36": 594.99,
-       "48": 657.68,
-       "60": 821.29,
-       "72": 883.97,
-       "84": 946.66,
-       "96": 1009.35,
-       "108": 1217.3,
-       "120": 1279.99,
-       "132": 1342.68,
-       "144": 1405.36,
-       "156": 1568.97,
-       "168": 1631.66,
-       "180": 1694.34,
-       "192": 1757.03,
-       "204": 1964.99,
-       "216": 2027.67,
-       "228": 2090.36,
-       "240": 2153.04,
-       "252": 2316.65,
-       "264": 2379.34,
-       "276": 2442.03,
-       "288": 2504.71
+       "24": 636.58,
+       "36": 720.83,
+       "48": 805.09,
+       "60": 996.35,
+       "72": 1080.61,
+       "84": 1164.87,
+       "96": 1249.13,
+       "108": 1506.9,
+       "120": 1591.16,
+       "132": 1675.41,
+       "144": 1759.67,
+       "156": 1950.93,
+       "168": 2035.19,
+       "180": 2119.45,
+       "192": 2203.71,
+       "204": 2461.48,
+       "216": 2545.74,
+       "228": 2629.99,
+       "240": 2714.25,
+       "252": 2905.51,
+       "264": 2989.77,
+       "276": 3074.03,
+       "288": 3158.29
       },
       "30": {
-       "24": 576.98,
-       "36": 645.67,
-       "48": 714.36,
-       "60": 888.9,
-       "72": 957.59,
-       "84": 1026.28,
-       "96": 1094.98,
-       "108": 1323.69,
-       "120": 1392.39,
-       "132": 1461.08,
-       "144": 1529.77,
-       "156": 1704.31,
-       "168": 1773.0,
-       "180": 1841.69,
-       "192": 1910.38,
-       "204": 2139.1,
-       "216": 2207.79,
-       "228": 2276.49,
-       "240": 2345.18,
-       "252": 2519.71,
-       "264": 2588.41,
-       "276": 2657.1,
-       "288": 2725.79
+       "24": 695.77,
+       "36": 788.06,
+       "48": 880.35,
+       "60": 1086.08,
+       "72": 1178.37,
+       "84": 1270.66,
+       "96": 1362.95,
+       "108": 1648.07,
+       "120": 1740.36,
+       "132": 1832.64,
+       "144": 1924.93,
+       "156": 2130.67,
+       "168": 2222.95,
+       "180": 2315.24,
+       "192": 2407.53,
+       "204": 2692.65,
+       "216": 2784.94,
+       "228": 2877.23,
+       "240": 2969.52,
+       "252": 3175.25,
+       "264": 3267.54,
+       "276": 3359.83,
+       "288": 3452.12
       },
       "36": {
-       "24": 621.65,
-       "36": 696.35,
-       "48": 771.05,
-       "60": 956.51,
-       "72": 1031.21,
-       "84": 1105.91,
-       "96": 1180.6,
-       "108": 1430.09,
-       "120": 1504.78,
-       "132": 1579.48,
-       "144": 1654.18,
-       "156": 1839.64,
-       "168": 1914.34,
-       "180": 1989.04,
-       "192": 2063.74,
-       "204": 2313.22,
-       "216": 2387.92,
-       "228": 2462.61,
-       "240": 2537.31,
-       "252": 2722.77,
-       "264": 2797.47,
-       "276": 2872.17,
-       "288": 2946.87
+       "24": 754.97,
+       "36": 855.29,
+       "48": 955.61,
+       "60": 1175.81,
+       "72": 1276.13,
+       "84": 1376.45,
+       "96": 1476.77,
+       "108": 1789.24,
+       "120": 1889.56,
+       "132": 1989.88,
+       "144": 2090.2,
+       "156": 2310.4,
+       "168": 2410.72,
+       "180": 2511.04,
+       "192": 2611.36,
+       "204": 2923.83,
+       "216": 3024.15,
+       "228": 3124.47,
+       "240": 3224.79,
+       "252": 3444.99,
+       "264": 3545.31,
+       "276": 3645.63,
+       "288": 3745.95
       },
       "42": {
-       "24": 666.33,
-       "36": 747.03,
-       "48": 827.74,
-       "60": 1024.12,
-       "72": 1104.82,
-       "84": 1185.53,
-       "96": 1266.23,
-       "108": 1536.48,
-       "120": 1617.18,
-       "132": 1697.89,
-       "144": 1778.59,
-       "156": 1974.98,
-       "168": 2055.68,
-       "180": 2136.38,
-       "192": 2217.09,
-       "204": 2487.33,
-       "216": 2568.04,
-       "228": 2648.74,
-       "240": 2729.45,
-       "252": 2925.83,
-       "264": 3006.54,
-       "276": 3087.24,
-       "288": 3167.94
+       "24": 814.16,
+       "36": 922.51,
+       "48": 1030.86,
+       "60": 1265.54,
+       "72": 1373.89,
+       "84": 1482.24,
+       "96": 1590.59,
+       "108": 1930.4,
+       "120": 2038.76,
+       "132": 2147.11,
+       "144": 2255.46,
+       "156": 2490.13,
+       "168": 2598.48,
+       "180": 2706.83,
+       "192": 2815.18,
+       "204": 3155.0,
+       "216": 3263.35,
+       "228": 3371.7,
+       "240": 3480.05,
+       "252": 3714.73,
+       "264": 3823.08,
+       "276": 3931.43,
+       "288": 4039.78
       },
       "48": {
-       "24": 711.0,
-       "36": 797.71,
-       "48": 884.42,
-       "60": 1091.73,
-       "72": 1178.44,
-       "84": 1265.15,
-       "96": 1351.86,
-       "108": 1642.87,
-       "120": 1729.58,
-       "132": 1816.29,
-       "144": 1903.0,
-       "156": 2110.31,
-       "168": 2197.02,
-       "180": 2283.73,
-       "192": 2370.44,
-       "204": 2661.45,
-       "216": 2748.16,
-       "228": 2834.87,
-       "240": 2921.58,
-       "252": 3128.89,
-       "264": 3215.6,
-       "276": 3302.31,
-       "288": 3389.02
+       "24": 873.36,
+       "36": 989.74,
+       "48": 1106.12,
+       "60": 1355.26,
+       "72": 1471.65,
+       "84": 1588.03,
+       "96": 1704.41,
+       "108": 2071.57,
+       "120": 2187.96,
+       "132": 2304.34,
+       "144": 2420.72,
+       "156": 2669.86,
+       "168": 2786.25,
+       "180": 2902.63,
+       "192": 3019.01,
+       "204": 3386.17,
+       "216": 3502.56,
+       "228": 3618.94,
+       "240": 3735.32,
+       "252": 3984.46,
+       "264": 4100.85,
+       "276": 4217.23,
+       "288": 4333.61
       },
       "54": {
-       "24": 856.6,
-       "36": 959.15,
-       "48": 1061.71,
-       "60": 1289.78,
-       "72": 1392.33,
-       "84": 1494.88,
-       "96": 1597.44,
-       "108": 1919.04,
-       "120": 2021.6,
-       "132": 2124.15,
-       "144": 2226.7,
-       "156": 2454.78,
-       "168": 2557.33,
-       "180": 2659.88,
-       "192": 2762.44,
-       "204": 3084.04,
-       "216": 3186.6,
-       "228": 3289.15,
-       "240": 3391.7,
-       "252": 3619.77,
-       "264": 3722.33,
-       "276": 3824.88,
-       "288": 3927.44
+       "24": 1039.56,
+       "36": 1176.85,
+       "48": 1314.14,
+       "60": 1590.63,
+       "72": 1727.92,
+       "84": 1865.21,
+       "96": 2002.5,
+       "108": 2409.89,
+       "120": 2547.18,
+       "132": 2684.47,
+       "144": 2821.76,
+       "156": 3098.25,
+       "168": 3235.54,
+       "180": 3372.84,
+       "192": 3510.13,
+       "204": 3917.51,
+       "216": 4054.81,
+       "228": 4192.1,
+       "240": 4329.39,
+       "252": 4605.88,
+       "264": 4743.17,
+       "276": 4880.46,
+       "288": 5017.75
       },
       "60": {
-       "24": 901.27,
-       "36": 1009.83,
-       "48": 1118.39,
-       "60": 1357.39,
-       "72": 1465.95,
-       "84": 1574.51,
-       "96": 1683.07,
-       "108": 2025.43,
-       "120": 2133.99,
-       "132": 2242.55,
-       "144": 2351.11,
-       "156": 2590.11,
-       "168": 2698.67,
-       "180": 2807.23,
-       "192": 2915.79,
-       "204": 3258.16,
-       "216": 3366.72,
-       "228": 3475.28,
-       "240": 3583.84,
-       "252": 3822.83,
-       "264": 3931.39,
-       "276": 4039.95,
-       "288": 4148.51
+       "24": 1098.75,
+       "36": 1244.07,
+       "48": 1389.4,
+       "60": 1680.36,
+       "72": 1825.68,
+       "84": 1971.0,
+       "96": 2116.32,
+       "108": 2551.06,
+       "120": 2696.38,
+       "132": 2841.7,
+       "144": 2987.03,
+       "156": 3277.99,
+       "168": 3423.31,
+       "180": 3568.63,
+       "192": 3713.95,
+       "204": 4148.69,
+       "216": 4294.01,
+       "228": 4439.33,
+       "240": 4584.66,
+       "252": 4875.62,
+       "264": 5020.94,
+       "276": 5166.26,
+       "288": 5311.58
       },
       "66": {
-       "24": 1035.64,
-       "36": 1159.01,
-       "48": 1282.38,
-       "60": 1553.21,
-       "72": 1676.59,
-       "84": 1799.96,
-       "96": 1923.33,
-       "108": 2331.58,
-       "120": 2454.95,
-       "132": 2578.32,
-       "144": 2701.69,
-       "156": 2972.52,
-       "168": 3095.89,
-       "180": 3219.27,
-       "192": 3342.64,
-       "204": 3750.89,
-       "216": 3874.26,
-       "228": 3997.63,
-       "240": 4121.0,
-       "252": 4391.83,
-       "264": 4515.2,
-       "276": 4638.57,
-       "288": 4761.95
+       "24": 1275.37,
+       "36": 1440.25,
+       "48": 1605.13,
+       "60": 1937.93,
+       "72": 2102.81,
+       "84": 2267.69,
+       "96": 2432.57,
+       "108": 2953.72,
+       "120": 3118.6,
+       "132": 3283.48,
+       "144": 3448.36,
+       "156": 3781.17,
+       "168": 3946.05,
+       "180": 4110.93,
+       "192": 4275.81,
+       "204": 4796.96,
+       "216": 4961.84,
+       "228": 5126.72,
+       "240": 5291.6,
+       "252": 5624.4,
+       "264": 5789.28,
+       "276": 5954.16,
+       "288": 6119.04
       },
       "72": {
-       "24": 1086.92,
-       "36": 1216.3,
-       "48": 1345.67,
-       "60": 1628.53,
-       "72": 1757.91,
-       "84": 1887.28,
-       "96": 2016.66,
-       "108": 2448.98,
-       "120": 2578.35,
-       "132": 2707.73,
-       "144": 2837.11,
-       "156": 3119.96,
-       "168": 3249.34,
-       "180": 3378.72,
-       "192": 3508.1,
-       "204": 3940.41,
-       "216": 4069.79,
-       "228": 4199.17,
-       "240": 4328.54,
-       "252": 4611.4,
-       "264": 4740.78,
-       "276": 4870.15,
-       "288": 4999.53
+       "24": 1343.21,
+       "36": 1516.12,
+       "48": 1689.03,
+       "60": 2037.74,
+       "72": 2210.65,
+       "84": 2383.57,
+       "96": 2556.48,
+       "108": 3109.3,
+       "120": 3282.21,
+       "132": 3455.12,
+       "144": 3628.03,
+       "156": 3976.75,
+       "168": 4149.66,
+       "180": 4322.57,
+       "192": 4495.48,
+       "204": 5048.3,
+       "216": 5221.21,
+       "228": 5394.13,
+       "240": 5567.04,
+       "252": 5915.75,
+       "264": 6088.66,
+       "276": 6261.57,
+       "288": 6434.48
       },
       "78": {
-       "24": 1138.19,
-       "36": 1273.58,
-       "48": 1408.96,
-       "60": 1703.84,
-       "72": 1839.23,
-       "84": 1974.61,
-       "96": 2110.0,
-       "108": 2566.37,
-       "120": 2701.76,
-       "132": 2837.14,
-       "144": 2972.52,
-       "156": 3267.41,
-       "168": 3402.79,
-       "180": 3538.17,
-       "192": 3673.56,
-       "204": 4129.93,
-       "216": 4265.32,
-       "228": 4400.7,
-       "240": 4536.08,
-       "252": 4830.97,
-       "264": 4966.35,
-       "276": 5101.73,
-       "288": 5237.12
+       "24": 1411.05,
+       "36": 1591.99,
+       "48": 1772.93,
+       "60": 2137.56,
+       "72": 2318.5,
+       "84": 2499.44,
+       "96": 2680.38,
+       "108": 3264.88,
+       "120": 3445.82,
+       "132": 3626.76,
+       "144": 3807.7,
+       "156": 4172.33,
+       "168": 4353.27,
+       "180": 4534.21,
+       "192": 4715.15,
+       "204": 5299.65,
+       "216": 5480.59,
+       "228": 5661.53,
+       "240": 5842.47,
+       "252": 6207.1,
+       "264": 6388.04,
+       "276": 6568.98,
+       "288": 6749.93
       },
       "84": {
-       "24": 1189.47,
-       "36": 1330.86,
-       "48": 1472.25,
-       "60": 1779.16,
-       "72": 1920.55,
-       "84": 2061.94,
-       "96": 2203.33,
-       "108": 2683.77,
-       "120": 2825.16,
-       "132": 2966.55,
-       "144": 3107.94,
-       "156": 3414.85,
-       "168": 3556.24,
-       "180": 3697.63,
-       "192": 3839.02,
-       "204": 4319.46,
-       "216": 4460.85,
-       "228": 4602.24,
-       "240": 4743.63,
-       "252": 5050.53,
-       "264": 5191.92,
-       "276": 5333.31,
-       "288": 5474.7
+       "24": 1478.89,
+       "36": 1667.86,
+       "48": 1856.83,
+       "60": 2237.37,
+       "72": 2426.34,
+       "84": 2615.32,
+       "96": 2804.29,
+       "108": 3420.45,
+       "120": 3609.43,
+       "132": 3798.4,
+       "144": 3987.37,
+       "156": 4367.91,
+       "168": 4556.88,
+       "180": 4745.86,
+       "192": 4934.83,
+       "204": 5550.99,
+       "216": 5739.97,
+       "228": 5928.94,
+       "240": 6117.91,
+       "252": 6498.45,
+       "264": 6687.42,
+       "276": 6876.4,
+       "288": 7065.37
       },
       "90": {
-       "24": 1240.75,
-       "36": 1388.14,
-       "48": 1535.54,
-       "60": 1854.47,
-       "72": 2001.87,
-       "84": 2149.27,
-       "96": 2296.66,
-       "108": 2801.17,
-       "120": 2948.56,
-       "132": 3095.96,
-       "144": 3243.35,
-       "156": 3562.29,
-       "168": 3709.68,
-       "180": 3857.08,
-       "192": 4004.48,
-       "204": 4508.98,
-       "216": 4656.38,
-       "228": 4803.77,
-       "240": 4951.17,
-       "252": 5270.1,
-       "264": 5417.5,
-       "276": 5564.89,
-       "288": 5712.29
+       "24": 1546.72,
+       "36": 1743.73,
+       "48": 1940.73,
+       "60": 2337.18,
+       "72": 2534.19,
+       "84": 2731.19,
+       "96": 2928.2,
+       "108": 3576.03,
+       "120": 3773.03,
+       "132": 3970.04,
+       "144": 4167.04,
+       "156": 4563.49,
+       "168": 4760.49,
+       "180": 4957.5,
+       "192": 5154.5,
+       "204": 5802.34,
+       "216": 5999.34,
+       "228": 6196.35,
+       "240": 6393.35,
+       "252": 6789.8,
+       "264": 6986.8,
+       "276": 7183.81,
+       "288": 7380.81
       },
       "96": {
-       "24": 1292.03,
-       "36": 1445.43,
-       "48": 1598.83,
-       "60": 1929.79,
-       "72": 2083.19,
-       "84": 2236.59,
-       "96": 2390.0,
-       "108": 2918.56,
-       "120": 3071.97,
-       "132": 3225.37,
-       "144": 3378.77,
-       "156": 3709.73,
-       "168": 3863.13,
-       "180": 4016.53,
-       "192": 4169.94,
-       "204": 4698.5,
-       "216": 4851.91,
-       "228": 5005.31,
-       "240": 5158.71,
-       "252": 5489.67,
-       "264": 5643.07,
-       "276": 5796.47,
-       "288": 5949.88
+       "24": 1614.56,
+       "36": 1819.6,
+       "48": 2024.64,
+       "60": 2436.99,
+       "72": 2642.03,
+       "84": 2847.07,
+       "96": 3052.1,
+       "108": 3731.6,
+       "120": 3936.64,
+       "132": 4141.68,
+       "144": 4346.71,
+       "156": 4759.07,
+       "168": 4964.11,
+       "180": 5169.14,
+       "192": 5374.18,
+       "204": 6053.68,
+       "216": 6258.72,
+       "228": 6463.75,
+       "240": 6668.79,
+       "252": 7081.15,
+       "264": 7286.18,
+       "276": 7491.22,
+       "288": 7696.25
       }
      },
      "options": [
@@ -12329,6 +12823,18 @@
          "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
         }
        ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
       },
       {
        "id": "pole_mounting",
@@ -12385,10 +12891,10 @@
       }
      },
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     },
     {
@@ -12437,354 +12943,354 @@
      ],
      "cells": {
       "18": {
-       "24": 702.95,
-       "36": 800.88,
-       "48": 898.8,
-       "60": 1113.36,
-       "72": 1211.29,
-       "84": 1309.22,
-       "96": 1407.15,
-       "108": 1697.48,
-       "120": 1795.4,
-       "132": 1893.33,
-       "144": 1991.26,
-       "156": 2205.82,
-       "168": 2303.75,
-       "180": 2401.68,
-       "192": 2499.61,
-       "204": 2789.93,
-       "216": 2887.86,
-       "228": 2985.79,
-       "240": 3083.72,
-       "252": 3298.28,
-       "264": 3396.21,
-       "276": 3494.14,
-       "288": 3592.07
+       "24": 833.26,
+       "36": 958.98,
+       "48": 1084.71,
+       "60": 1335.75,
+       "72": 1461.48,
+       "84": 1587.2,
+       "96": 1712.93,
+       "108": 2067.1,
+       "120": 2192.83,
+       "132": 2318.56,
+       "144": 2444.28,
+       "156": 2695.33,
+       "168": 2821.05,
+       "180": 2946.78,
+       "192": 3072.5,
+       "204": 3426.68,
+       "216": 3552.41,
+       "228": 3678.13,
+       "240": 3803.86,
+       "252": 4054.9,
+       "264": 4180.63,
+       "276": 4306.35,
+       "288": 4432.08
       },
       "24": {
-       "24": 788.87,
-       "36": 892.8,
-       "48": 996.74,
-       "60": 1229.1,
-       "72": 1333.04,
-       "84": 1436.97,
-       "96": 1540.91,
-       "108": 1872.62,
-       "120": 1976.55,
-       "132": 2080.49,
-       "144": 2184.42,
-       "156": 2416.78,
-       "168": 2520.72,
-       "180": 2624.66,
-       "192": 2728.59,
-       "204": 3060.3,
-       "216": 3164.24,
-       "228": 3268.17,
-       "240": 3372.11,
-       "252": 3604.47,
-       "264": 3708.4,
-       "276": 3812.34,
-       "288": 3916.28
+       "24": 941.95,
+       "36": 1075.71,
+       "48": 1209.47,
+       "60": 1483.23,
+       "72": 1616.99,
+       "84": 1750.74,
+       "96": 1884.5,
+       "108": 2290.77,
+       "120": 2424.53,
+       "132": 2558.29,
+       "144": 2692.05,
+       "156": 2965.81,
+       "168": 3099.57,
+       "180": 3233.32,
+       "192": 3367.08,
+       "204": 3773.35,
+       "216": 3907.11,
+       "228": 4040.87,
+       "240": 4174.63,
+       "252": 4448.39,
+       "264": 4582.15,
+       "276": 4715.9,
+       "288": 4849.66
       },
       "30": {
-       "24": 874.79,
-       "36": 984.73,
-       "48": 1094.68,
-       "60": 1344.84,
-       "72": 1454.78,
-       "84": 1564.72,
-       "96": 1674.66,
-       "108": 2047.76,
-       "120": 2157.7,
-       "132": 2267.64,
-       "144": 2377.58,
-       "156": 2627.74,
-       "168": 2737.69,
-       "180": 2847.63,
-       "192": 2957.57,
-       "204": 3330.66,
-       "216": 3440.61,
-       "228": 3550.55,
-       "240": 3660.49,
-       "252": 3910.65,
-       "264": 4020.59,
-       "276": 4130.54,
-       "288": 4240.48
+       "24": 1050.65,
+       "36": 1192.43,
+       "48": 1334.22,
+       "60": 1630.71,
+       "72": 1772.49,
+       "84": 1914.28,
+       "96": 2056.07,
+       "108": 2514.44,
+       "120": 2656.23,
+       "132": 2798.02,
+       "144": 2939.81,
+       "156": 3236.29,
+       "168": 3378.08,
+       "180": 3519.87,
+       "192": 3661.66,
+       "204": 4120.03,
+       "216": 4261.82,
+       "228": 4403.6,
+       "240": 4545.39,
+       "252": 4841.88,
+       "264": 4983.66,
+       "276": 5125.45,
+       "288": 5267.24
       },
       "36": {
-       "24": 960.72,
-       "36": 1076.66,
-       "48": 1192.61,
-       "60": 1460.57,
-       "72": 1576.52,
-       "84": 1692.47,
-       "96": 1808.42,
-       "108": 2222.9,
-       "120": 2338.85,
-       "132": 2454.8,
-       "144": 2570.74,
-       "156": 2838.7,
-       "168": 2954.65,
-       "180": 3070.6,
-       "192": 3186.55,
-       "204": 3601.03,
-       "216": 3716.98,
-       "228": 3832.93,
-       "240": 3948.88,
-       "252": 4216.83,
-       "264": 4332.78,
-       "276": 4448.73,
-       "288": 4564.68
+       "24": 1159.34,
+       "36": 1309.16,
+       "48": 1458.98,
+       "60": 1778.18,
+       "72": 1928.0,
+       "84": 2077.82,
+       "96": 2227.64,
+       "108": 2738.11,
+       "120": 2887.93,
+       "132": 3037.75,
+       "144": 3187.57,
+       "156": 3506.77,
+       "168": 3656.59,
+       "180": 3806.41,
+       "192": 3956.23,
+       "204": 4466.7,
+       "216": 4616.52,
+       "228": 4766.34,
+       "240": 4916.16,
+       "252": 5235.36,
+       "264": 5385.18,
+       "276": 5535.0,
+       "288": 5684.82
       },
       "42": {
-       "24": 1046.64,
-       "36": 1168.59,
-       "48": 1290.55,
-       "60": 1576.31,
-       "72": 1698.26,
-       "84": 1820.22,
-       "96": 1942.17,
-       "108": 2398.04,
-       "120": 2519.99,
-       "132": 2641.95,
-       "144": 2763.9,
-       "156": 3049.66,
-       "168": 3171.62,
-       "180": 3293.57,
-       "192": 3415.53,
-       "204": 3871.39,
-       "216": 3993.35,
-       "228": 4115.3,
-       "240": 4237.26,
-       "252": 4523.02,
-       "264": 4644.97,
-       "276": 4766.93,
-       "288": 4888.88
+       "24": 1268.04,
+       "36": 1425.89,
+       "48": 1583.74,
+       "60": 1925.66,
+       "72": 2083.51,
+       "84": 2241.36,
+       "96": 2399.21,
+       "108": 2961.78,
+       "120": 3119.63,
+       "132": 3277.48,
+       "144": 3435.33,
+       "156": 3777.26,
+       "168": 3935.11,
+       "180": 4092.96,
+       "192": 4250.81,
+       "204": 4813.37,
+       "216": 4971.23,
+       "228": 5129.08,
+       "240": 5286.93,
+       "252": 5628.85,
+       "264": 5786.7,
+       "276": 5944.55,
+       "288": 6102.4
       },
       "48": {
-       "24": 1132.56,
-       "36": 1260.52,
-       "48": 1388.48,
-       "60": 1692.04,
-       "72": 1820.0,
-       "84": 1947.97,
-       "96": 2075.93,
-       "108": 2573.18,
-       "120": 2701.14,
-       "132": 2829.1,
-       "144": 2957.06,
-       "156": 3260.62,
-       "168": 3388.58,
-       "180": 3516.54,
-       "192": 3644.51,
-       "204": 4141.76,
-       "216": 4269.72,
-       "228": 4397.68,
-       "240": 4525.64,
-       "252": 4829.2,
-       "264": 4957.16,
-       "276": 5085.12,
-       "288": 5213.08
+       "24": 1376.73,
+       "36": 1542.61,
+       "48": 1708.5,
+       "60": 2073.14,
+       "72": 2239.02,
+       "84": 2404.9,
+       "96": 2570.79,
+       "108": 3185.45,
+       "120": 3351.33,
+       "132": 3517.21,
+       "144": 3683.1,
+       "156": 4047.74,
+       "168": 4213.62,
+       "180": 4379.5,
+       "192": 4545.39,
+       "204": 5160.05,
+       "216": 5325.93,
+       "228": 5491.81,
+       "240": 5657.7,
+       "252": 6022.34,
+       "264": 6188.22,
+       "276": 6354.1,
+       "288": 6519.99
       },
       "54": {
-       "24": 1346.91,
-       "36": 1504.46,
-       "48": 1662.02,
-       "60": 2006.96,
-       "72": 2164.52,
-       "84": 2322.07,
-       "96": 2479.63,
-       "108": 3041.85,
-       "120": 3199.41,
-       "132": 3356.96,
-       "144": 3514.52,
-       "156": 3859.46,
-       "168": 4017.02,
-       "180": 4174.57,
-       "192": 4332.13,
-       "204": 4894.35,
-       "216": 5051.91,
-       "228": 5209.46,
-       "240": 5367.02,
-       "252": 5711.96,
-       "264": 5869.52,
-       "276": 6027.07,
-       "288": 6184.62
+       "24": 1625.43,
+       "36": 1828.72,
+       "48": 2032.01,
+       "60": 2448.75,
+       "72": 2652.04,
+       "84": 2855.34,
+       "96": 3058.63,
+       "108": 3754.76,
+       "120": 3958.06,
+       "132": 4161.35,
+       "144": 4364.64,
+       "156": 4781.38,
+       "168": 4984.67,
+       "180": 5187.96,
+       "192": 5391.25,
+       "204": 6087.39,
+       "216": 6290.68,
+       "228": 6493.97,
+       "240": 6697.26,
+       "252": 7114.0,
+       "264": 7317.29,
+       "276": 7520.59,
+       "288": 7723.88
       },
       "60": {
-       "24": 1432.83,
-       "36": 1596.39,
-       "48": 1759.95,
-       "60": 2122.7,
-       "72": 2286.26,
-       "84": 2449.82,
-       "96": 2613.38,
-       "108": 3217.0,
-       "120": 3380.56,
-       "132": 3544.12,
-       "144": 3707.68,
-       "156": 4070.42,
-       "168": 4233.98,
-       "180": 4397.54,
-       "192": 4561.1,
-       "204": 5164.72,
-       "216": 5328.28,
-       "228": 5491.84,
-       "240": 5655.4,
-       "252": 6018.15,
-       "264": 6181.71,
-       "276": 6345.27,
-       "288": 6508.83
+       "24": 1734.13,
+       "36": 1945.45,
+       "48": 2156.77,
+       "60": 2596.23,
+       "72": 2807.55,
+       "84": 3018.88,
+       "96": 3230.2,
+       "108": 3978.43,
+       "120": 4189.76,
+       "132": 4401.08,
+       "144": 4612.4,
+       "156": 5051.86,
+       "168": 5263.18,
+       "180": 5474.51,
+       "192": 5685.83,
+       "204": 6434.06,
+       "216": 6645.39,
+       "228": 6856.71,
+       "240": 7068.03,
+       "252": 7507.49,
+       "264": 7718.81,
+       "276": 7930.14,
+       "288": 8141.46
       },
       "66": {
-       "24": 1608.45,
-       "36": 1786.82,
-       "48": 1965.2,
-       "60": 2366.65,
-       "72": 2545.02,
-       "84": 2723.39,
-       "96": 2901.77,
-       "108": 3591.89,
-       "120": 3770.26,
-       "132": 3948.63,
-       "144": 4127.0,
-       "156": 4528.46,
-       "168": 4706.83,
-       "180": 4885.2,
-       "192": 5063.57,
-       "204": 5753.7,
-       "216": 5932.07,
-       "228": 6110.44,
-       "240": 6288.81,
-       "252": 6690.27,
-       "264": 6868.64,
-       "276": 7047.01,
-       "288": 7225.38
+       "24": 1960.24,
+       "36": 2191.12,
+       "48": 2422.0,
+       "60": 2911.56,
+       "72": 3142.44,
+       "84": 3373.32,
+       "96": 3604.19,
+       "108": 4463.6,
+       "120": 4694.48,
+       "132": 4925.36,
+       "144": 5156.24,
+       "156": 5645.79,
+       "168": 5876.67,
+       "180": 6107.55,
+       "192": 6338.43,
+       "204": 7197.83,
+       "216": 7428.71,
+       "228": 7659.59,
+       "240": 7890.47,
+       "252": 8380.03,
+       "264": 8610.91,
+       "276": 8841.79,
+       "288": 9072.67
       },
       "72": {
-       "24": 1700.98,
-       "36": 1885.36,
-       "48": 2069.74,
-       "60": 2490.09,
-       "72": 2674.47,
-       "84": 2858.85,
-       "96": 3043.22,
-       "108": 3778.04,
-       "120": 3962.42,
-       "132": 4146.79,
-       "144": 4331.17,
-       "156": 4751.53,
-       "168": 4935.9,
-       "180": 5120.28,
-       "192": 5304.66,
-       "204": 6039.47,
-       "216": 6223.85,
-       "228": 6408.23,
-       "240": 6592.61,
-       "252": 7012.96,
-       "264": 7197.34,
-       "276": 7381.72,
-       "288": 7566.09
+       "24": 2077.58,
+       "36": 2316.49,
+       "48": 2555.4,
+       "60": 3069.12,
+       "72": 3308.03,
+       "84": 3546.94,
+       "96": 3785.85,
+       "108": 4701.67,
+       "120": 4940.59,
+       "132": 5179.5,
+       "144": 5418.41,
+       "156": 5932.12,
+       "168": 6171.03,
+       "180": 6409.94,
+       "192": 6648.86,
+       "204": 7564.68,
+       "216": 7803.59,
+       "228": 8042.5,
+       "240": 8281.41,
+       "252": 8795.13,
+       "264": 9034.04,
+       "276": 9272.95,
+       "288": 9511.86
       },
       "78": {
-       "24": 1793.51,
-       "36": 1983.89,
-       "48": 2174.27,
-       "60": 2613.53,
-       "72": 2803.92,
-       "84": 2994.3,
-       "96": 3184.68,
-       "108": 3964.18,
-       "120": 4154.57,
-       "132": 4344.95,
-       "144": 4535.34,
-       "156": 4974.59,
-       "168": 5164.98,
-       "180": 5355.36,
-       "192": 5545.74,
-       "204": 6325.25,
-       "216": 6515.63,
-       "228": 6706.01,
-       "240": 6896.4,
-       "252": 7335.65,
-       "264": 7526.04,
-       "276": 7716.42,
-       "288": 7906.81
+       "24": 2194.92,
+       "36": 2441.86,
+       "48": 2688.81,
+       "60": 3226.68,
+       "72": 3473.62,
+       "84": 3720.57,
+       "96": 3967.51,
+       "108": 4939.75,
+       "120": 5186.69,
+       "132": 5433.63,
+       "144": 5680.58,
+       "156": 6218.45,
+       "168": 6465.4,
+       "180": 6712.34,
+       "192": 6959.28,
+       "204": 7931.52,
+       "216": 8178.46,
+       "228": 8425.41,
+       "240": 8672.35,
+       "252": 9210.23,
+       "264": 9457.17,
+       "276": 9704.11,
+       "288": 9951.05
       },
       "84": {
-       "24": 1886.03,
-       "36": 2082.42,
-       "48": 2278.81,
-       "60": 2736.97,
-       "72": 2933.36,
-       "84": 3129.75,
-       "96": 3326.14,
-       "108": 4150.33,
-       "120": 4346.72,
-       "132": 4543.11,
-       "144": 4739.5,
-       "156": 5197.66,
-       "168": 5394.05,
-       "180": 5590.44,
-       "192": 5786.83,
-       "204": 6611.02,
-       "216": 6807.41,
-       "228": 7003.8,
-       "240": 7200.19,
-       "252": 7658.35,
-       "264": 7854.74,
-       "276": 8051.13,
-       "288": 8247.52
+       "24": 2312.26,
+       "36": 2567.23,
+       "48": 2822.21,
+       "60": 3384.24,
+       "72": 3639.22,
+       "84": 3894.19,
+       "96": 4149.16,
+       "108": 5177.83,
+       "120": 5432.8,
+       "132": 5687.77,
+       "144": 5942.75,
+       "156": 6504.78,
+       "168": 6759.76,
+       "180": 7014.73,
+       "192": 7269.7,
+       "204": 8298.37,
+       "216": 8553.34,
+       "228": 8808.31,
+       "240": 9063.29,
+       "252": 9625.32,
+       "264": 9880.3,
+       "276": 10135.27,
+       "288": 10390.24
       },
       "90": {
-       "24": 1978.56,
-       "36": 2180.96,
-       "48": 2383.35,
-       "60": 2860.41,
-       "72": 3062.81,
-       "84": 3265.2,
-       "96": 3467.6,
-       "108": 4336.48,
-       "120": 4538.87,
-       "132": 4741.27,
-       "144": 4943.67,
-       "156": 5420.72,
-       "168": 5623.12,
-       "180": 5825.52,
-       "192": 6027.91,
-       "204": 6896.79,
-       "216": 7099.19,
-       "228": 7301.58,
-       "240": 7503.98,
-       "252": 7981.04,
-       "264": 8183.43,
-       "276": 8385.83,
-       "288": 8588.23
+       "24": 2429.6,
+       "36": 2692.6,
+       "48": 2955.61,
+       "60": 3541.81,
+       "72": 3804.81,
+       "84": 4067.82,
+       "96": 4330.82,
+       "108": 5415.9,
+       "120": 5678.91,
+       "132": 5941.91,
+       "144": 6204.92,
+       "156": 6791.11,
+       "168": 7054.12,
+       "180": 7317.12,
+       "192": 7580.13,
+       "204": 8665.21,
+       "216": 8928.22,
+       "228": 9191.22,
+       "240": 9454.23,
+       "252": 10040.42,
+       "264": 10303.43,
+       "276": 10566.43,
+       "288": 10829.44
       },
       "96": {
-       "24": 2071.09,
-       "36": 2279.49,
-       "48": 2487.89,
-       "60": 2983.85,
-       "72": 3192.25,
-       "84": 3400.66,
-       "96": 3609.06,
-       "108": 4522.63,
-       "120": 4731.03,
-       "132": 4939.43,
-       "144": 5147.83,
-       "156": 5643.79,
-       "168": 5852.19,
-       "180": 6060.6,
-       "192": 6269.0,
-       "204": 7182.57,
-       "216": 7390.97,
-       "228": 7599.37,
-       "240": 7807.77,
-       "252": 8303.73,
-       "264": 8512.13,
-       "276": 8720.54,
-       "288": 8928.94
+       "24": 2546.94,
+       "36": 2817.98,
+       "48": 3089.01,
+       "60": 3699.37,
+       "72": 3970.41,
+       "84": 4241.44,
+       "96": 4512.48,
+       "108": 5653.98,
+       "120": 5925.02,
+       "132": 6196.05,
+       "144": 6467.09,
+       "156": 7077.45,
+       "168": 7348.48,
+       "180": 7619.52,
+       "192": 7890.55,
+       "204": 9032.06,
+       "216": 9303.09,
+       "228": 9574.13,
+       "240": 9845.16,
+       "252": 10455.52,
+       "264": 10726.56,
+       "276": 10997.59,
+       "288": 11268.63
       }
      },
      "options": [
@@ -12809,6 +13315,18 @@
          "waiver": "No permit is being pulled. A signed waiver is required before fabrication."
         }
        ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
       },
       {
        "id": "pole_mounting",
@@ -12865,10 +13383,10 @@
       }
      },
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     }
    ],
@@ -14603,6 +15121,18 @@
        ]
       },
       {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "pole_mounting",
        "label": "Mounting",
        "type": "select",
@@ -14652,10 +15182,10 @@
       }
      },
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     },
     {
@@ -14687,6 +15217,18 @@
        ]
       },
       {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "pole_mounting",
        "label": "Mounting",
        "type": "select",
@@ -14736,10 +15278,10 @@
       }
      },
      "permitting": {
-      "permit_each": 488.0,
       "permit_per_job": 300.0,
       "engineering": 750.0,
-      "drafting": 200.0
+      "drafting": 200.0,
+      "rate": "canopy"
      }
     }
    ],
