@@ -12377,6 +12377,205 @@
    "notice": "Retractable awnings price the mounting, frame and footers only. The awning itself comes from SunPro as double the amount of a full preorder. DO NOT USE QUICK QUOTE!"
   },
   {
+   "id": "small_frame_install",
+   "label": "Small Frame Awning - Installation Only",
+   "variant_label": "Type",
+   "pricing_model": "rate",
+   "dims": [
+    {
+     "key": "width",
+     "label": "Width",
+     "unit": "ft",
+     "to_ft": 1.0
+    },
+    {
+     "key": "projection",
+     "label": "Projection",
+     "unit": "ft",
+     "to_ft": 1.0
+    }
+   ],
+   "matrix_axes": null,
+   "variants": [
+    {
+     "id": "new",
+     "label": "Small new frame installation",
+     "basis": "each",
+     "rate": 0.0,
+     "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
+       "id": "flashing",
+       "label": "Flashing",
+       "type": "qty",
+       "unit_price": 7.5,
+       "unit_word": "lineal ft",
+       "survives_composer": true,
+       "reveal": true,
+       "auto_from": "wall_seam"
+      }
+     ],
+     "powder_coat": null,
+     "install_table": "fabric_frame",
+     "dims": [
+      {
+       "key": "width",
+       "label": "Width",
+       "unit": "ft",
+       "to_ft": 1.0
+      },
+      {
+       "key": "projection",
+       "label": "Projection",
+       "unit": "ft",
+       "to_ft": 1.0
+      }
+     ],
+     "note": "Installation only - the awning itself is priced in Awning Composer.",
+     "area_dims": [
+      "width",
+      "projection"
+     ],
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 200.0,
+      "rate": "awning"
+     }
+    },
+    {
+     "id": "recover",
+     "label": "Small recover installation",
+     "basis": "each",
+     "rate": 0.0,
+     "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
+       "id": "strip",
+       "label": "Staple frame",
+       "type": "select",
+       "rate_basis": "per_sqft",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No strip",
+         "rate": 0,
+         "included": true
+        },
+        {
+         "id": "strip",
+         "label": "Strip staple frame",
+         "rate": 1.95
+        }
+       ]
+      },
+      {
+       "id": "flashing",
+       "label": "Flashing",
+       "type": "qty",
+       "unit_price": 7.5,
+       "unit_word": "lineal ft",
+       "survives_composer": true,
+       "reveal": true,
+       "auto_from": "wall_seam"
+      }
+     ],
+     "powder_coat": null,
+     "install_table": "recover",
+     "dims": [
+      {
+       "key": "width",
+       "label": "Width",
+       "unit": "ft",
+       "to_ft": 1.0
+      },
+      {
+       "key": "projection",
+       "label": "Projection",
+       "unit": "ft",
+       "to_ft": 1.0
+      }
+     ],
+     "note": "Installation only - the awning itself is priced in Awning Composer.",
+     "area_dims": [
+      "width",
+      "projection"
+     ],
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "awning"
+     }
+    }
+   ],
+   "note": "Small frame awnings (two dimensions 8 ft or under) are priced in Awning Composer. This prices the INSTALLATION only, from the New Installation worksheet. Sizes under 6 ft wide or 4 ft projection price at the 6 x 4 figure."
+  },
+  {
    "id": "standing_seam",
    "label": "Standing Seam Awning",
    "variant_label": "Type",
