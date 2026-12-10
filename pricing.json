@@ -1143,6 +1143,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "arm_type",
        "label": "Arm type",
        "type": "select",
@@ -1253,6 +1286,12 @@
       "dim": "width",
       "over": 8.0,
       "note": "Over 8 ft wide this shutter takes a middle arm. Make sure there is a place for the middle arm to land."
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
      }
     },
     {
@@ -1362,6 +1401,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "arm_type",
        "label": "Arm type",
        "type": "select",
@@ -1468,6 +1540,12 @@
       "dim": "width",
       "over": 8.0,
       "note": "Over 8 ft wide this shutter takes a middle arm. Make sure there is a place for the middle arm to land."
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
      }
     },
     {
@@ -1577,6 +1655,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "arm_type",
        "label": "Arm type",
        "type": "select",
@@ -1683,6 +1794,12 @@
       "dim": "width",
       "over": 8.0,
       "note": "Over 8 ft wide this shutter takes a middle arm. Make sure there is a place for the middle arm to land."
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
      }
     },
     {
@@ -1828,6 +1945,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "arm_type",
        "label": "Arm type",
        "type": "select",
@@ -1938,6 +2088,12 @@
       "dim": "width",
       "over": 8.0,
       "note": "Over 8 ft wide this shutter takes a middle arm. Make sure there is a place for the middle arm to land."
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
      }
     }
    ]
@@ -8275,6 +8431,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "frame_finish",
        "label": "Frame finish",
        "type": "select",
@@ -8353,7 +8542,13 @@
       ],
       "source": "Colonial Shutters!A1"
      },
-     "install_table": "colonial_decorative"
+     "install_table": "colonial_decorative",
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     },
     {
      "id": "deluxe",
@@ -8462,6 +8657,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "frame_finish",
        "label": "Frame finish",
        "type": "select",
@@ -8550,6 +8778,12 @@
       "72": 3,
       "84": 3,
       "96": 3
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
      }
     },
     {
@@ -8659,6 +8893,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "frame_finish",
        "label": "Frame finish",
        "type": "select",
@@ -8747,6 +9014,12 @@
       "72": 3,
       "84": 3,
       "96": 3
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
      }
     }
    ],
@@ -8780,6 +9053,39 @@
      "rate": 96.29,
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "flashing",
        "label": "Flashing",
        "type": "qty",
@@ -8805,7 +9111,13 @@
        "unit": "ft",
        "to_ft": 1.0
       }
-     ]
+     ],
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     }
    ]
   },
@@ -8823,6 +9135,39 @@
      "basis": "sqft",
      "rate": 8.349,
      "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
       {
        "id": "fabric",
        "label": "Fabric",
@@ -8886,7 +9231,13 @@
        "to_ft": 1.0
       }
      ],
-     "note": "Includes tiebacks. 1.75 fullness factor."
+     "note": "Includes tiebacks. 1.75 fullness factor.",
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     },
     {
      "id": "corner",
@@ -8894,6 +9245,39 @@
      "basis": "lineal_ft",
      "rate": 35.0,
      "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
       {
        "id": "fabric",
        "label": "Fabric",
@@ -8929,7 +9313,13 @@
        "to_ft": 1.0
       }
      ],
-     "note": "Priced per foot of height. Includes tiebacks."
+     "note": "Priced per foot of height. Includes tiebacks.",
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     },
     {
      "id": "rollup",
@@ -8937,6 +9327,39 @@
      "basis": "sqft",
      "rate": 11.349,
      "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
       {
        "id": "fabric",
        "label": "Fabric",
@@ -8999,7 +9422,13 @@
        "unit": "ft",
        "to_ft": 1.0
       }
-     ]
+     ],
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     },
     {
      "id": "vinyl",
@@ -9007,6 +9436,39 @@
      "basis": "sqft",
      "rate": 24.18,
      "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
       {
        "id": "fabric",
        "label": "Fabric",
@@ -9042,7 +9504,13 @@
        "unit": "ft",
        "to_ft": 1.0
       }
-     ]
+     ],
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     },
     {
      "id": "slidewire",
@@ -9050,6 +9518,39 @@
      "basis": "sqft",
      "rate": 22.33,
      "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
       {
        "id": "fabric",
        "label": "Fabric",
@@ -9107,14 +9608,54 @@
        "unit": "ft",
        "to_ft": 1.0
       }
-     ]
+     ],
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     },
     {
      "id": "rod",
      "label": "Powder coated drapery rod",
      "basis": "lineal_ft",
      "rate": 20.0,
-     "options": [],
+     "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      }
+     ],
      "powder_coat": null,
      "install_table": null,
      "dims": [
@@ -9124,14 +9665,54 @@
        "unit": "ft",
        "to_ft": 1.0
       }
-     ]
+     ],
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     },
     {
      "id": "weights",
      "label": "Chain drapery weights",
      "basis": "lineal_ft",
      "rate": 9.67,
-     "options": [],
+     "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      }
+     ],
      "powder_coat": null,
      "install_table": null,
      "dims": [
@@ -9141,7 +9722,13 @@
        "unit": "ft",
        "to_ft": 1.0
       }
-     ]
+     ],
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     }
    ]
   },
@@ -9216,6 +9803,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "brackets",
        "label": "Brackets",
        "type": "qty",
@@ -9233,7 +9853,13 @@
       }
      ],
      "powder_coat": null,
-     "install_table": "pergola"
+     "install_table": "pergola",
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     }
    ],
    "note": "Rafters every 16\", projecting 2.5 ft. Price excludes brackets."
@@ -9526,6 +10152,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "frame_finish",
        "label": "Frame finish",
        "type": "select",
@@ -9632,6 +10291,12 @@
      "rebuilt": {
       "count": 66,
       "soft": 32
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
      }
     }
    ]
@@ -9924,6 +10589,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "locking",
        "label": "Closes and locks",
        "type": "select",
@@ -9963,6 +10661,12 @@
      "rebuilt": {
       "count": 8,
       "soft": 0
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
      }
     },
     {
@@ -10228,6 +10932,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "locking",
        "label": "Closes and locks",
        "type": "select",
@@ -10263,7 +11000,13 @@
       }
      ],
      "powder_coat": null,
-     "install_table": "bahama_deluxe_impact"
+     "install_table": "bahama_deluxe_impact",
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     }
    ]
   },
@@ -11006,8 +11749,10 @@
       {
        "id": "valance",
        "label": "Valance",
-       "type": "rate_sqft",
-       "unit_price": 6.5
+       "type": "qty",
+       "unit_price": 22.0,
+       "unit_word": "lineal ft",
+       "hint": "lineal feet of valance"
       },
       {
        "id": "powdercoat",
@@ -11157,6 +11902,39 @@
      "base_rate": 14.5,
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "fabric",
        "label": "Fabric",
        "type": "select",
@@ -11213,8 +11991,10 @@
       {
        "id": "valance",
        "label": "Valance",
-       "type": "rate_sqft",
-       "unit_price": 6.5
+       "type": "qty",
+       "unit_price": 22.0,
+       "unit_word": "lineal ft",
+       "hint": "lineal feet of valance"
       },
       {
        "id": "staple",
@@ -11362,6 +12142,12 @@
         "rate": 53.2
        }
       ]
+     },
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
      }
     }
    ],
@@ -11504,6 +12290,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "frame_finish",
        "label": "Frame finish",
        "type": "select",
@@ -11551,7 +12370,13 @@
       ],
       "source": "Bahama Panel-Valance!A1"
      },
-     "install_table": "louvered_panel"
+     "install_table": "louvered_panel",
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     }
    ]
   },
@@ -12200,6 +13025,39 @@
      "rate": 0.0,
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "mounting",
        "label": "Mounting method",
        "type": "select",
@@ -12311,7 +13169,13 @@
        "to_ft": 1.0
       }
      ],
-     "note": "The awning itself is not priced here \u2014 add the SunPro figure to this line. Free-standing frame mounting prices as wall mounted plus the frame, plus two footers when they apply."
+     "note": "The awning itself is not priced here \u2014 add the SunPro figure to this line. Free-standing frame mounting prices as wall mounted plus the frame, plus two footers when they apply.",
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     },
     {
      "id": "recover",
@@ -12319,6 +13183,39 @@
      "basis": "each",
      "rate": 0.0,
      "options": [
+      {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
       {
        "id": "valance_applique",
        "label": "Valance applique",
@@ -12371,7 +13268,13 @@
        "to_ft": 1.0
       }
      ],
-     "note": "Fabric replacement only. Installation is a flat $280 at any size."
+     "note": "Fabric replacement only. Installation is a flat $280 at any size.",
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     }
    ],
    "notice": "Retractable awnings price the mounting, frame and footers only. The awning itself comes from SunPro as double the amount of a full preorder. DO NOT USE QUICK QUOTE!"
@@ -14044,6 +14947,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "half_legs",
        "label": "Half height legs",
        "type": "pct",
@@ -14051,7 +14987,13 @@
       }
      ],
      "powder_coat": null,
-     "install_table": "fabric_frame"
+     "install_table": "fabric_frame",
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     },
     {
      "id": "powder125",
@@ -14451,6 +15393,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "half_legs",
        "label": "Half height legs",
        "type": "pct",
@@ -14458,7 +15433,13 @@
       }
      ],
      "powder_coat": null,
-     "install_table": "fabric_frame"
+     "install_table": "fabric_frame",
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     },
     {
      "id": "mill15",
@@ -14858,6 +15839,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "half_legs",
        "label": "Half height legs",
        "type": "pct",
@@ -14865,7 +15879,13 @@
       }
      ],
      "powder_coat": null,
-     "install_table": "fabric_frame"
+     "install_table": "fabric_frame",
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     },
     {
      "id": "powder15",
@@ -15265,6 +16285,39 @@
      },
      "options": [
       {
+       "id": "permit",
+       "label": "Permitting",
+       "type": "select",
+       "choices": [
+        {
+         "id": "none",
+         "label": "No permit",
+         "included": true
+        },
+        {
+         "id": "include",
+         "label": "Include permit"
+        },
+        {
+         "id": "customer",
+         "label": "Customer pulls the permit",
+         "waiver": "Customer is pulling the permit. A signed waiver is required before fabrication."
+        }
+       ]
+      },
+      {
+       "id": "permit_elec",
+       "label": "Permit add-on: electrical (any lights, fans or motors, including ones not on this quote)",
+       "type": "permit_flag",
+       "addon": "electrical"
+      },
+      {
+       "id": "permit_sign",
+       "label": "Permit add-on: lettering or logo (sign permit)",
+       "type": "permit_flag",
+       "addon": "lettering"
+      },
+      {
        "id": "half_legs",
        "label": "Half height legs",
        "type": "pct",
@@ -15272,7 +16325,13 @@
       }
      ],
      "powder_coat": null,
-     "install_table": "fabric_frame"
+     "install_table": "fabric_frame",
+     "permitting": {
+      "permit_per_job": 300.0,
+      "engineering": 750.0,
+      "drafting": 0.0,
+      "rate": "posts"
+     }
     }
    ],
    "note": "Enter the rise and the projection; the deck length is their hypotenuse and is what the price matrix is indexed on. Price excludes installation. Beyond 5 ft projection requires 1.5\" tubing."
