@@ -14474,7 +14474,17 @@
        "unit_price": 400.0
       }
      ],
-     "powder_coat": null,
+     "powder_coat": {
+      "components": [
+       {
+        "id": "frame",
+        "label": "Frame",
+        "basis": "vs_variant",
+        "variant": "mill"
+       }
+      ],
+      "source": "Standing Seam (2): powder table minus mill table"
+     },
      "install_table": "standing_seam",
      "posts": {
       "rule": {
